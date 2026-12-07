@@ -51,6 +51,26 @@ window.LESBIEL = {
       subtitle: "Episódio no Spotify",
       text: "Ativista, escritora e organizadora estadunidense, autora de Stone Butch Blues. Sua obra e militância articularam as lutas de classe, gênero e sexualidade, deixando um legado fundamental para a história LGBTQIA+.",
       link: "https://open.spotify.com/episode/380MFYWZtdh1E3BHJP22M5?si=c53e8f9da3ef4d14"
+    },
+    {
+      number: "04",
+      img: "assets/img/maria-firmina-dos-reis.jpg",
+      alt: "Retrato de Maria Firmina dos Reis",
+      imgClass: "card-img-verde",
+      title: "Maria Firmina dos Reis",
+      subtitle: "Episódio no Spotify",
+      text: "Primeira romancista brasileira, autoria de Úrsula (1859). Abolicionista e professora, escreveu uma das primeiras obras de ficção do Brasil, trazendo uma heroína negra e inteligente como protagonista e antecipando discussões sobre raça, gênero e educação.",
+      link: "https://open.spotify.com/episode/4f79iqr6DF7iEvSYIYbBol?si=ca36e75ccd5d4912"
+    },
+    {
+      number: "05",
+      img: "assets/img/gloria-anzaldúa.jpg",
+      alt: "Retrato de Gloria Anzaldúa",
+      imgClass: "card-img-bege-dark",
+      title: "Gloria Anzaldúa",
+      subtitle: "Episódio no Spotify",
+      text: "Escritora, poeta e teórica chicana, autora de Borderlands / La Frontera. Desenvolveu a teoria da identidade de fronteira e do novo mestiçaje, explorando as fronteiras entre culturas, gêneros, línguas e sexualidades.",
+      link: "https://open.spotify.com/episode/3yP4gY2aEUpKUzoRTZrdxG?si=112213df96ee43d8"
     }
   ],
 /* ---- Carrossel de citações -------------------------------------------- */
